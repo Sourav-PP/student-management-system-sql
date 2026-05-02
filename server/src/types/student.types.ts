@@ -1,0 +1,15 @@
+export interface Student {
+  id: number;
+  name: string;
+  email: string;
+  age: number;
+  course: string;
+  created_at?: Date;
+}
+
+export interface CreateStudentDTO {
+  name: string;
+  email: string;
+  age: number;
+  course: string;
+};
